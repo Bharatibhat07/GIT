@@ -27,7 +27,7 @@ app.use('/api/users', userRoutes);
 
 // Test route
 app.get('/', (req, res) => {
-  res.send('Campus Grievance Portal Backend Running ');
+  res.send('Campus Grievance Portal Backend Running and working ');
 });
 
 // Start server
